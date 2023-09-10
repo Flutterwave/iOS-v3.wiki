@@ -47,7 +47,7 @@ This wiki page provides an overview of the configuration options and parameters 
 ### `config.email`
 
 - Summary: Set the customer's email address.
-- Usage Example: `config.email = "sample@example.com"`
+- Usage Example: `config.email = "user@example.com"`
 - Description: Configure the customer's email address for communication and transaction notifications.
 - [More Details](#config-email)
 
@@ -61,7 +61,7 @@ This wiki page provides an overview of the configuration options and parameters 
 ### `config.phoneNumber`
 
 - Summary: Set the customer's phone number.
-- Usage Example: `config.phoneNumber = "09054682679"`
+- Usage Example: `config.phoneNumber = "08000000000"`
 - Description: Configure the customer's phone number for transaction-related communications.
 - [More Details](#config-phonenumber)
 
@@ -103,14 +103,14 @@ This wiki page provides an overview of the configuration options and parameters 
 ### `config.publicKey`
 
 - Summary: Set the public key for authentication.
-- Usage Example: `config.publicKey = "FLWPUBK_TEST-1c857c8f4ff1a2715b6b7c90e7ebc458-X"`
+- Usage Example: `config.publicKey = "FLWPUBK_TEST-FLW275407301c90e7ebc458275407301-X"`
 - Description: Configure the public key for authentication and transaction processing.
 - [More Details](#config-publickey)
 
 ### `config.encryptionKey`
 
 - Summary: Set the encryption key for secure communication.
-- Usage Example: `config.encryptionKey = "FLWSECK_TESTe5861929badf"`
+- Usage Example: `config.encryptionKey = "FLWSECK_TESTFLW275407301"`
 - Description: Configure the encryption key for secure data transmission.
 - [More Details](#config-encryptionkey)
 
