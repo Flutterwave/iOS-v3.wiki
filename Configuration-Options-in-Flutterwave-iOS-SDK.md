@@ -61,7 +61,7 @@ This wiki page provides an overview of the configuration options and parameters 
 ### `config.phoneNumber`
 
 - Summary: Set the customer's phone number.
-- Usage Example: `config.phoneNumber = "07065362811"`
+- Usage Example: `config.phoneNumber = "09054682679"`
 - Description: Configure the customer's phone number for transaction-related communications.
 - [More Details](#config-phonenumber)
 
