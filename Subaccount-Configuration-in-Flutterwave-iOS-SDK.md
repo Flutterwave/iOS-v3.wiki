@@ -28,7 +28,7 @@ When configuring subaccounts in the SDK, you need to provide the following param
 
 If you're not using ratio-based splitting, you can set it to nil.
 
-**charge_type**: The type of split you want to use with this subaccount. Use "percentage" if you want to receive a percentage of each transaction, or "flat" if you want to receive a flat fee from each transaction.
+**charge_type**: The type of split you want to use with this subaccount. Use "**percentage**" if you want to receive a percentage of each transaction, or "**flat**" if you want to receive a flat fee from each transaction.
 
 **charge**: The amount you want to receive as commission on each transaction. The charge value should align with the charge_type.
 
