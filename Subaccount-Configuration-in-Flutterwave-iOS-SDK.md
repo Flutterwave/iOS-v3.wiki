@@ -17,7 +17,7 @@ After creating a collection subaccount, you will receive an `id` in the API resp
     "id": 2181,
     ...
 }
-
+```
 You will use this id when configuring subaccounts in your Flutterwave iOS SDK integration.
 
 ### Configuration Parameters
